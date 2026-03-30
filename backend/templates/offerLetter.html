@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      line-height: 1.8;
+      color: #333;
+    }
+
+    .company-header {
+      margin-bottom: 30px;
+    }
+
+    .company-header h2 {
+      margin: 0;
+      color: #2c3e50;
+    }
+
+    .date {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+
+    .subject {
+      font-weight: bold;
+      margin-top: 20px;
+      margin-bottom: 15px;
+    }
+
+    .signature {
+      margin-top: 60px;
+    }
+
+    .divider {
+      margin: 30px 0;
+      border-top: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div >
+    <h2>Global Enterprises Limited</h2>
+    <p>27, meenatchi nagar</p>
+    <p>Chennai, Tamil Nadu</p>
+    <p>Phone: 1234567890</p>
+    <p>Email: raksikahr@gmail.com</p>
+  </div>
+
+  <div class="date">
+    Date: {{currentDate}}
+  </div>
+
+  <p>
+    To,<br />
+    {{candidateName}}<br />
+    {{candidateAddress}}<br />
+    {{candidateCity}}
+  </p>
+
+  <div class="subject">
+    Subject: Offer of Employment
+  </div>
+
+  <p>Dear {{candidateName}},</p>
+
+  <p>
+    We are pleased to offer you the position of <strong>{{role}}</strong> with {{companyName}}.
+  </p>
+
+  <p>
+    Your employment will commence on <strong>{{joiningDate}}</strong>.
+  </p>
+
+  <p>
+    You will receive a total compensation of <strong>{{salary}}</strong>, payable as per the company payroll schedule and subject to applicable statutory deductions.
+  </p>
+
+  <p>
+    Your employment will be governed by the rules, regulations, and policies of the company as amended from time to time.
+  </p>
+
+  <p>
+    Kindly confirm your acceptance of this offer by signing and returning a copy of this letter.
+  </p>
+
+  <p>
+    We look forward to welcoming you to our team and wish you a successful and rewarding career with us.
+  </p>
+
+  <div class="signature">
+    Yours sincerely,<br /><br />
+    _________________________<br />
+    Authorized Signatory<br />
+    {{companyName}}
+  </div>
+
+  <div class="divider"></div>
+
+  <p>
+    Accepted by:<br /><br />
+    _________________________<br />
+    {{candidateName}}<br />
+    Date: ________________
+  </p>
+
+</body>
+</html>
